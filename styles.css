@@ -90,10 +90,47 @@ nav a.active {
 .meta-box {
     background-color: var(--light-pink);
     border-left: 4px solid var(--primary-blue);
-    padding: 1.5rem;
+    padding: 1.5rem 2rem;
     margin: 2rem auto;
     max-width: 1200px;
     border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.meta-box-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.meta-icon {
+    font-size: 1.5rem;
+    color: var(--primary-blue);
+}
+
+.meta-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.meta-label {
+    font-size: 0.85rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.meta-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--dark-text);
 }
 
 .meta-box p {
@@ -103,6 +140,114 @@ nav a.active {
 
 .meta-box strong {
     color: var(--primary-blue);
+}
+
+/* Comparison Table */
+.comparison-table-wrapper {
+    overflow-x: auto;
+    margin: 2rem 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+}
+
+.comparison-table thead {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0052A3 100%);
+}
+
+.comparison-table th {
+    padding: 1.2rem 1rem;
+    text-align: left;
+    color: var(--white);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.comparison-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.comparison-table tbody tr {
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.comparison-table tbody tr:nth-child(even) {
+    background-color: var(--light-gray);
+}
+
+.comparison-table tbody tr:hover {
+    background-color: var(--light-pink);
+}
+
+.clickable-row {
+    cursor: pointer;
+}
+
+.clickable-row:hover {
+    transform: scale(1.01);
+}
+
+.badge-new {
+    display: inline-block;
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+.visit-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0052A3 100%);
+    color: var(--white);
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    white-space: nowrap;
+}
+
+.visit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 102, 204, 0.4);
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .meta-box-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        padding: 0.8rem 0.6rem;
+        font-size: 0.9rem;
+    }
+
+    .visit-btn {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    .badge-new {
+        font-size: 0.6rem;
+        padding: 0.15rem 0.4rem;
+    }
 }
 
 /* Main Content */
