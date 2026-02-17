@@ -530,6 +530,40 @@ footer {
     line-height: 1.8;
 }
 
+/* Blog Post List */
+.blog-post-list {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0;
+}
+
+.blog-post-list li {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.blog-post-list li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.blog-post-list li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+.blog-post-list li a:hover {
+    color: #0052A3;
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
     .header-container {
